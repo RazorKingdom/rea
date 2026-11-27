@@ -23,6 +23,9 @@ export const TOOL_EXAMPLE_OVERRIDES: Readonly<
   procedure_info: { procedure: "main" },
   trace_native_values: { procedure: "0x1000" },
   inspect_native_data_type: { type: "/MyStruct" },
+  define_native_data_types: {
+    declarations: "struct session { int id; struct session *next; };",
+  },
   inspect_native_instruction: { address: "0x1000" },
   resolve_native_call_targets: { address: "0x1000" },
   read_function_instructions: { procedure: "main" },
@@ -53,6 +56,7 @@ export const TOOL_EXAMPLE_OVERRIDES: Readonly<
   trace_feature: { query: "license" },
   trace_call_path: { start: "0x1000", goal: "0x1100" },
   trace_native_ui_action: { action: "buildTapped:" },
+  decompile_all: { output_directory: "/tmp/decompile-out" },
   open_binary: { path: "/tmp/fixture" },
   open_bundle_resources: { path: "/tmp/Fixture.app" },
   export_evidence_bundle: { path: "/tmp/evidence.json" },
